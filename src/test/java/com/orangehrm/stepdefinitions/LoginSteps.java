@@ -81,8 +81,9 @@ public class LoginSteps {
 
     @Then("the Dashboard page is displayed")
     public void theDashboardPageIsDisplayed() {
-        assertTrue("Expected the URL to end with /dashboard/index (FR-001 / AC-001) but was "
-                + dashboardPage().currentUrl(), dashboardPage().isDashboardUrlDisplayed());
+        DashboardPage page = dashboardPage();
+        assertTrue("Expected the URL to end with /dashboard/index (FR-001 / AC-001) but was " + page.currentUrl(),
+                page.isDashboardUrlDisplayed());
     }
 
     // NFR-002 / AC-008: the page after submit must be served over https unless the override is set.
