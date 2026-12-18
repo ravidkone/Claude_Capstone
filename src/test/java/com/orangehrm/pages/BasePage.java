@@ -6,6 +6,7 @@ import java.net.URISyntaxException;
 import java.time.Duration;
 import java.util.List;
 import org.openqa.selenium.By;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -50,16 +51,18 @@ public abstract class BasePage {
 
     /** Fast absence check: polls only for {@link #ABSENCE_CHECK_WINDOW}. */
     protected boolean isNotDisplayed(By locator) {
-        List<WebElement> matches = driver.findElements(locator);
-        if (matches.stream().noneMatch(WebElement::isDisplayed)) {
-            return true;
-        }
         try {
+            if (driver.findElements(locator).stream().noneMatch(WebElement::isDisplayed)) {
+                return true;
+            }
             new WebDriverWait(driver, ABSENCE_CHECK_WINDOW).until(
                     ExpectedConditions.invisibilityOfElementLocated(locator));
             return true;
         } catch (TimeoutException e) {
             return false;
+        } catch (StaleElementReferenceException e) {
+            // The element was removed between lookup and check, which means it is no longer displayed.
+            return true;
         }
     }
 
