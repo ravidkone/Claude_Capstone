@@ -1,0 +1,8 @@
+# Architect Run Log
+
+| Run # | Timestamp | Input Source | Output (Artifact / IDs) | Status | Note |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-18 | artifacts/requirements.md (FR-001..FR-006, AC-001..AC-006; commit: Not Found, directory is not a git repository) | architecture.md, AD-001..AD-011 | Pending review | Uncommitted per instruction (git identity unset). No NFRs in requirements; NFR-002 reference in CLAUDE.md flagged as open question. |
+| 2 | 2026-12-18 | artifacts/requirements.md (FR-001..FR-006, NFR-002, AC-001..AC-007; commit: Not Found, not a git repository); artifacts/design-review.md (DR-001, DR-002 resolved; DR-008) | architecture.md, AD-001..AD-013 (new: AD-012, AD-013) | Pending review | Revision. NFR-002 traced in AD-007; FR-004 best-effort (AD-012); DR-008 applied (AD-013); DR-003..DR-014 others listed as proposed. Uncommitted. |
+| 3 | 2026-12-18 | artifacts/requirements.md (FR-001..FR-006, NFR-002, AC-001..AC-008; commit: Not Found, not a git repository); user decisions DR-015, DR-016, DR-017, base.url | architecture.md, AD-001..AD-013 (no new IDs) | Pending review | AD-013 ratified; AD-012 to AD-013 citations fixed in 3 places; AC-008 traced; no-AC risk removed; base.url recorded. Other proposals remain proposed. Uncommitted. |
+| 4 | 2026-12-18 | artifacts/requirements.md (commit: Not Found, not a git repository); artifacts/design-review.md (DR-003..DR-007, DR-009..DR-014 accepted) | architecture.md, AD-001..AD-013 (no new IDs) | Pending review | Proposed items moved to confirmed and applied (scenario tags, placeholder/footer scope, Employee out of scope, no retry, reports, pinned versions). Uncommitted. |
