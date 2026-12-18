@@ -131,7 +131,7 @@ public class LoginSteps {
         assertEquals("password", loginPage().getPasswordInputType());
     }
 
-    // FR-002 / AC-002: presence and visibility only (DR-004, DR-005 Proposed).
+    // FR-002 / AC-002: presence and visibility only (DR-004, DR-005).
     @Then("the login page shows the logo, Username and Password fields with placeholders, the Login button, "
             + "the Forgot your password link, and the footer with copyright and social links")
     public void theLoginPageShowsItsCoreElements() {

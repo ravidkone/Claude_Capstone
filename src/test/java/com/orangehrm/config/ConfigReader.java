@@ -15,7 +15,7 @@ import java.util.function.Function;
 public final class ConfigReader {
 
     private static final String CONFIG_FILE = "config.properties";
-    // The committed demo password is public test data (DR-010, Proposed); AD-009.
+    // The committed demo password is public test data (DR-010); AD-009.
     private static final String PUBLIC_DEMO_HOST = "opensource-demo.orangehrmlive.com";
     private static final String COMMITTED_DEMO_PASSWORD = "admin123";
 

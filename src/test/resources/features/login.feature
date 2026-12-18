@@ -12,7 +12,7 @@ Feature: OrangeHRM login
     Then the Dashboard page is displayed
     And the page after submit is served over https
 
-  # FR-001 / AC-001 (Enter key), NFR-002 / AC-008. Tag TS_LOG_008 is Proposed (DR-003).
+  # FR-001 / AC-001 (Enter key), NFR-002 / AC-008. Tag TS_LOG_008 per DR-003.
   @TS_LOG_008 @positive
   Scenario: TS_LOG_008 Successful login with valid credentials using the Enter key
     Given the OrangeHRM login page is displayed
@@ -77,13 +77,13 @@ Feature: OrangeHRM login
     When the user enters only the password "maskedvalue"
     Then the Password field masks the entered characters
 
-  # FR-002 / AC-002. Tag TS_LOG_009 is Proposed (DR-003); presence/visibility only (DR-004, DR-005 Proposed).
+  # FR-002 / AC-002. Tag TS_LOG_009 per DR-003; presence/visibility only (DR-004, DR-005).
   @TS_LOG_009 @validation
   Scenario: TS_LOG_009 Login page shows its core elements
     Given the OrangeHRM login page is displayed
     Then the login page shows the logo, Username and Password fields with placeholders, the Login button, the Forgot your password link, and the footer with copyright and social links
 
-  # FR-004 / AC-004 (best-effort, AD-012). Tag TS_LOG_010 is Proposed (DR-003).
+  # FR-004 / AC-004 (best-effort, AD-012). Tag TS_LOG_010 per DR-003.
   @TS_LOG_010 @positive
   Scenario: TS_LOG_010 Authentication loading indicator is observed on a best-effort basis
     Given the OrangeHRM login page is displayed

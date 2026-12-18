@@ -42,7 +42,7 @@ public class LoginPage extends BasePage {
 
     /**
      * Opens the confirmed base.url. getBaseUrl() fails closed first (NFR-002 / AC-007), so no navigation
-     * happens for a non-https URL. TASK-017 (DR-007, Proposed): fail fast with a clear message when unreachable.
+     * happens for a non-https URL. TASK-017 (DR-007): fail fast with a clear message when unreachable.
      */
     public void open() {
         String baseUrl = ConfigReader.getInstance().getBaseUrl();
@@ -111,7 +111,7 @@ public class LoginPage extends BasePage {
                 + "//span[contains(@class,'oxd-input-field-error-message')]");
     }
 
-    // FR-002 / AC-002 (TASK-010): presence and visibility only. DR-005 (Proposed): no target/asset checks.
+    // FR-002 / AC-002 (TASK-010): presence and visibility only. DR-005: no target/asset checks.
     public boolean isBrandingLogoDisplayed() {
         return isDisplayed(BRANDING_LOGO);
     }
@@ -124,7 +124,7 @@ public class LoginPage extends BasePage {
         return isDisplayed(PASSWORD_INPUT);
     }
 
-    /** DR-004 (Proposed): only checks that a placeholder exists; exact "Username" text is not asserted. */
+    /** DR-004: only checks that a placeholder exists; exact "Username" text is not asserted. */
     public boolean hasUsernamePlaceholder() {
         return hasNonEmptyAttribute(waitForVisible(USERNAME_INPUT), "placeholder");
     }
