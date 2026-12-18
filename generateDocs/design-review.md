@@ -1,0 +1,8 @@
+# Design Review Run Log
+
+| Run # | Timestamp | Input Source | Output (Artifact / IDs) | Status | Note |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-18 | artifacts/architecture.md (AD-001..AD-011) and artifacts/requirements.md (commit: Not Found, directory is not a git repository) | design-review.md, DR-001..DR-014 (Critical 0, High 2, Medium 8, Low 4) | Pending review | Uncommitted per instruction. DR-001 (NFR-002) and DR-002 (FR-004) are High and need user confirmation. Architecture unchanged. |
+| 2 | 2026-12-18 | artifacts/architecture.md revision 2 (AD-001..AD-013) and artifacts/requirements.md (NFR-002, AC-007; commit: Not Found, not a git repository) | design-review.md, DR-001..DR-017 (Critical 0, High 2 resolved, Medium 10, Low 5) | Pending review | DR-001, DR-002 resolved by user and verified. New DR-015 (post-submit HTTPS has no AC), DR-016 (AD-013 applied before acceptance), DR-017 (AD-012/AD-013 mislabels). Uncommitted. |
+| 3 | 2026-12-18 | artifacts/architecture.md revision 3 (AD-001..AD-013) and artifacts/requirements.md (NFR-002, AC-007, AC-008; commit: Not Found, not a git repository) | design-review.md, DR-001..DR-017 (Critical 0, High 0 open, Medium 7 open, Low 4 open) | Pending review | DR-008, DR-015, DR-016, DR-017 resolved and verified; base.url recorded. Readiness: Ready for planning. Uncommitted. |
+| 4 | 2026-12-18 | artifacts/architecture.md revision 3 and artifacts/requirements.md (commit: Not Found, not a git repository) | design-review.md, DR-001..DR-017 (all Resolved/Accepted; 0 open) | Approved by user (all recommendations accepted) | DR-003..007, 009..012 accepted; DR-013, DR-014 no change. Readiness: Ready for planning. Uncommitted. |
